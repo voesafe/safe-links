@@ -9,7 +9,7 @@ Regras permanentes para qualquer trabalho neste projeto.
 
 Página **link-in-bio mobile-first** da **SAFE Escola de Aviação**, para uso na bio do Instagram (`@voesafe`). Reúne botões clicáveis que levam a WhatsApp, cursos, YouTube, redes sociais, etc. Substitui o antigo bio.site.
 
-**Stack:** HTML + CSS + JavaScript puro (sem framework, sem build). Deploy via GitHub Pages, domínio recomendado `links.voesafe.com`.
+**Stack:** HTML + CSS + JavaScript puro (sem framework, sem build). Deploy via GitHub Pages (repo `github.com/voesafe/safe-links`), domínio `links.voesafe.com.br` (arquivo `CNAME` na raiz; DNS CNAME `links` → `voesafe.github.io` no Hostinger).
 
 **Padrão visual (decisão):** tema **claro** SAFE — fundo claro (`--bg-top #eef3fa` → `--bg-bottom #f8fafc`), marinho (`--navy #142240`) só como cor de texto/acento, azul/teal da marca nos ícones e degradês. **Nada de fundo escuro.** Coluna central mobile-first com `max-width: 480px`. Colunas de grid usam `minmax(0, 1fr)` e o `body` tem `overflow-x: hidden` (guarda contra transbordo).
 

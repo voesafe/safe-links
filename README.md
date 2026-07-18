@@ -40,11 +40,15 @@ Todos os botões já apontam para destinos oficiais (não há mais `href="#"`):
 
 > Verifique se os Google Forms estão publicados e aceitando respostas públicas.
 
-## Domínio recomendado
+## Domínio
 
-`links.voesafe.com`
+`links.voesafe.com.br` (arquivo `CNAME` na raiz).
 
-Depois de publicar no GitHub Pages, crie um registro CNAME no DNS apontando para o endereço fornecido pelo GitHub.
+No DNS do `voesafe.com.br` (Hostinger), criar um registro **CNAME**:
+- **Nome/Host:** `links`
+- **Aponta para:** `voesafe.github.io`
+
+Depois, em GitHub → Settings → Pages → Custom domain, confirmar `links.voesafe.com.br` e ativar **Enforce HTTPS**.
 
 ## Rastreamento
 
