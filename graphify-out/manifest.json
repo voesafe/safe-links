@@ -10,9 +10,9 @@
     "semantic_hash": "78916750e183cba3dcdb551d5971d392"
   },
   "index.html": {
-    "mtime": 1784381085.4723043,
-    "ast_hash": "064e19eabf827d1c242f6c02918e2c90",
-    "semantic_hash": "064e19eabf827d1c242f6c02918e2c90"
+    "mtime": 1784386127.6983714,
+    "ast_hash": "054dc3576c17574c3fdb781d82fd21af",
+    "semantic_hash": "054dc3576c17574c3fdb781d82fd21af"
   },
   "assets/hero-mc01.jpg": {
     "mtime": 1784387246.0,
@@ -25,8 +25,18 @@
     "semantic_hash": "ee2a9bbfed76b53978e77e90aed2c81f"
   },
   "CLAUDE.md": {
-    "mtime": 1784381135.5853748,
-    "ast_hash": "61c1654c576329b4bc235aefaf790b68",
-    "semantic_hash": "61c1654c576329b4bc235aefaf790b68"
+    "mtime": 1784386139.8262286,
+    "ast_hash": "529b09eba962a8c6a13a2c8bb3cbc4e8",
+    "semantic_hash": "529b09eba962a8c6a13a2c8bb3cbc4e8"
+  },
+  "assets/apple-touch-icon.png": {
+    "mtime": 1784386116.203819,
+    "ast_hash": "54e4d3822de35dc366773ae7ad98b089",
+    "semantic_hash": "54e4d3822de35dc366773ae7ad98b089"
+  },
+  "assets/favicon.png": {
+    "mtime": 1784386116.1854863,
+    "ast_hash": "62788c760056d379fe5216eca6207599",
+    "semantic_hash": "62788c760056d379fe5216eca6207599"
   }
 }

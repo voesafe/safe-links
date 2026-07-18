@@ -1,101 +1,99 @@
 # Graph Report - .  (2026-07-18)
 
 ## Corpus Check
-- 2 files · ~22,308 words
+- 2 files · ~24,481 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 47 nodes · 46 edges · 12 communities (6 shown, 6 thin omitted)
-- Extraction: 67% EXTRACTED · 33% INFERRED · 0% AMBIGUOUS · INFERRED: 15 edges (avg confidence: 0.82)
-- Token cost: 26,401 input · 4,659 output
+- 53 nodes · 56 edges · 9 communities (6 shown, 3 thin omitted)
+- Extraction: 68% EXTRACTED · 32% INFERRED · 0% AMBIGUOUS · INFERRED: 18 edges (avg confidence: 0.81)
+- Token cost: 28,797 input · 5,081 output
 
 ## Community Hubs (Navigation)
-- [[_COMMUNITY_Rede social Instagram (@voesafe)|Rede social Instagram (@voesafe)]]
+- [[_COMMUNITY_Assets logo-safe, hero-mc01, favicon, apple-touch-icon|Assets: logo-safe, hero-mc01, favicon, apple-touch-icon]]
+- [[_COMMUNITY_Statscredibility block removed; dormant counter code in app.js|Stats/credibility block removed; dormant counter code in app.js]]
 - [[_COMMUNITY_Montaer MC-01 Light Sport Aircraft in Flight|Montaer MC-01 Light Sport Aircraft in Flight]]
-- [[_COMMUNITY_Pendências Forms públicos, analytics, stats removidas, favicon|Pendências: Forms públicos, analytics, stats removidas, favicon]]
+- [[_COMMUNITY_Social instagram — instagram.comvoesafe|Social instagram — instagram.com/voesafe]]
 - [[_COMMUNITY_app.js|app.js]]
 - [[_COMMUNITY_Link-in-Bio Profile Avatar|Link-in-Bio Profile Avatar]]
-- [[_COMMUNITY_Deploy via GitHub Pages (links.voesafe.com)|Deploy via GitHub Pages (links.voesafe.com)]]
-- [[_COMMUNITY_Workflow obrigatório Graphify-first|Workflow obrigatório Graphify-first]]
-- [[_COMMUNITY_Regras de execução e segurança|Regras de execução e segurança]]
 - [[_COMMUNITY_Deploy — GitHub Pages, domain links.voesafe.com|Deploy — GitHub Pages, domain links.voesafe.com]]
-- [[_COMMUNITY_Rodapé (foot)|Rodapé (foot)]]
 - [[_COMMUNITY_README links reference (official destinations)|README links reference (official destinations)]]
 - [[_COMMUNITY_Tracking event safe_link_click (link_name, link_url)|Tracking event safe_link_click (link_name, link_url)]]
 
 ## God Nodes (most connected - your core abstractions)
-1. `Seção Links / Acessos rápidos (nav)` - 6 edges
-2. `Montaer MC-01 Light Sport Aircraft in Flight` - 5 edges
-3. `SAFE Logo Brandmark` - 4 edges
-4. `Seção Redes Sociais` - 4 edges
-5. `Botão Campanha Teórico Custo ZERO (WhatsApp 7430)` - 4 edges
+1. `index.html — SAFE link-in-bio page` - 11 edges
+2. `Section: Links / Acessos rápidos` - 8 edges
+3. `Montaer MC-01 Light Sport Aircraft in Flight` - 5 edges
+4. `Section: Redes Sociais` - 5 edges
+5. `SAFE Logo Brandmark` - 4 edges
 6. `Aspirational Aviation Branding Mood` - 3 edges
 7. `SAFE Escola de Aviação (Flight School Brand)` - 3 edges
-8. `Botão Quero me tornar piloto (WhatsApp Comercial 9562)` - 3 edges
-9. `Link Banco de Talentos (Google Forms)` - 3 edges
-10. `Link Trabalhe na SAFETEC (Google Forms)` - 3 edges
+8. `Favicon / site icon (favicon.png + apple-touch-icon.png)` - 3 edges
+9. `Section: Perfil (header/profile)` - 3 edges
+10. `Link teorico_zero — Campanha Teórico Custo ZERO (WhatsApp 19 99600-7430)` - 3 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Pendências: Forms públicos, analytics, stats removidas, favicon` --references--> `Meta tags Open Graph + theme-color claro #eef3fa`  [INFERRED]
+- `Deploy: GitHub Pages (repo voesafe/safe-links, domain links.voesafe.com)` --references--> `index.html — SAFE link-in-bio page`  [INFERRED]
   /Users/macbookpro/Documents/01. Código VSCODE SAFE/safe-links/CLAUDE.md → /Users/macbookpro/Documents/01. Código VSCODE SAFE/safe-links/index.html
-- `Decisão de design: tema claro + mobile-first 480px` --rationale_for--> `Meta tags Open Graph + theme-color claro #eef3fa`  [INFERRED]
+- `Mandatory Graphify-first workflow rule` --conceptually_related_to--> `index.html — SAFE link-in-bio page`  [INFERRED]
   /Users/macbookpro/Documents/01. Código VSCODE SAFE/safe-links/CLAUDE.md → /Users/macbookpro/Documents/01. Código VSCODE SAFE/safe-links/index.html
-- `UTM utm_source=katoosh personaliza botão teorico_zero` --references--> `Botão Campanha Teórico Custo ZERO (WhatsApp 7430)`  [EXTRACTED]
+- `Execution/safety rules: show commands, preserve files` --conceptually_related_to--> `index.html — SAFE link-in-bio page`  [INFERRED]
   /Users/macbookpro/Documents/01. Código VSCODE SAFE/safe-links/CLAUDE.md → /Users/macbookpro/Documents/01. Código VSCODE SAFE/safe-links/index.html
-- `Dois contatos WhatsApp ativos (campanha + comercial)` --references--> `Botão Campanha Teórico Custo ZERO (WhatsApp 7430)`  [EXTRACTED]
+- `Stats/credibility block removed; dormant counter code in app.js` --conceptually_related_to--> `Section: Links / Acessos rápidos`  [INFERRED]
   /Users/macbookpro/Documents/01. Código VSCODE SAFE/safe-links/CLAUDE.md → /Users/macbookpro/Documents/01. Código VSCODE SAFE/safe-links/index.html
-- `Dois contatos WhatsApp ativos (campanha + comercial)` --references--> `Botão Quero me tornar piloto (WhatsApp Comercial 9562)`  [EXTRACTED]
+- `Design decision: light theme + mobile-first 480px column` --rationale_for--> `index.html — SAFE link-in-bio page`  [EXTRACTED]
   /Users/macbookpro/Documents/01. Código VSCODE SAFE/safe-links/CLAUDE.md → /Users/macbookpro/Documents/01. Código VSCODE SAFE/safe-links/index.html
 
 ## Import Cycles
 - None detected.
 
 ## Hyperedges (group relationships)
-- **Botões de acesso na nav Links** — index_teorico_zero, index_whatsapp_comercial, index_site_cursos [EXTRACTED 1.00]
-- **Ícones da seção Redes Sociais** — index_instagram, index_youtube_social, index_linkedin, index_site_rodape [EXTRACTED 1.00]
-- **Regras permanentes do projeto (CLAUDE.md)** — claude_graphify_rule, claude_safety_rules, claude_design_decision [INFERRED 0.85]
+- **WhatsApp conversion buttons (campaign + commercial)** — index_teorico_zero, index_whatsapp_comercial, claude_utm_katoosh [INFERRED 0.85]
+- **SAFE brand identity assets (favicon, brand, perfil section)** — index_favicon, index_safe_brand, index_section_perfil [INFERRED 0.75]
 
-## Communities (12 total, 6 thin omitted)
+## Communities (9 total, 3 thin omitted)
 
-### Community 0 - "Rede social Instagram (@voesafe)"
+### Community 0 - "Assets: logo-safe, hero-mc01, favicon, apple-touch-icon"
+Cohesion: 0.21
+Nodes (12): Assets: logo-safe, hero-mc01, favicon, apple-touch-icon, Deploy: GitHub Pages (repo voesafe/safe-links, domain links.voesafe.com), Design decision: light theme + mobile-first 480px column, Mandatory Graphify-first workflow rule, Pending: analytics (GA4/GTM/Pixel) not installed — head placeholders, Execution/safety rules: show commands, preserve files, Favicon / site icon (favicon.png + apple-touch-icon.png), Open Graph + theme-color light (#eef3fa) meta (+4 more)
+
+### Community 1 - "Stats/credibility block removed; dormant counter code in app.js"
 Cohesion: 0.22
-Nodes (9): Rede social Instagram (@voesafe), Rede social LinkedIn (company/voesafe), Seção Perfil (header/avatar/nome/handle/bio), Link Conheça nossos cursos (voesafe.com.br), Link Site oficial no rodapé (voesafe.com.br), Link Site oficial no topo (voesafe.com.br), Seção Redes Sociais, Link Canal no YouTube (@voesafe) (+1 more)
+Nodes (9): Stats/credibility block removed; dormant counter code in app.js, UTM utm_source=katoosh personalizes teorico_zero in app.js, WhatsApp campaign contact +55 19 99600-7430 (teorico_zero), WhatsApp commercial contact +55 12 99706-9562 (whatsapp_comercial), Link banco_talentos — Banco de Talentos (Google Forms), Link safetec — Trabalhe na SAFETEC (Google Forms), Section: Links / Acessos rápidos, Link teorico_zero — Campanha Teórico Custo ZERO (WhatsApp 19 99600-7430) (+1 more)
 
-### Community 1 - "Montaer MC-01 Light Sport Aircraft in Flight"
+### Community 2 - "Montaer MC-01 Light Sport Aircraft in Flight"
 Cohesion: 0.36
 Nodes (8): Montaer MC-01 Light Sport Aircraft in Flight, Aspirational Aviation Branding Mood, Single Aircraft Against Clear Blue Sky, Hero Cover Behind Link-in-Bio Profile, Hero Cover Image (hero-mc01.jpg), Blue and Yellow Brazilian-Themed Livery, Aircraft Registration PS-SFH, SAFE Escola de Aviação (Flight School Brand)
 
-### Community 2 - "Pendências: Forms públicos, analytics, stats removidas, favicon"
-Cohesion: 0.39
-Nodes (8): Pendências: Forms públicos, analytics, stats removidas, favicon, UTM utm_source=katoosh personaliza botão teorico_zero, Dois contatos WhatsApp ativos (campanha + comercial), Link Banco de Talentos (Google Forms), Seção Links / Acessos rápidos (nav), Link Trabalhe na SAFETEC (Google Forms), Botão Campanha Teórico Custo ZERO (WhatsApp 7430), Botão Quero me tornar piloto (WhatsApp Comercial 9562)
+### Community 3 - "Social instagram — instagram.com/voesafe"
+Cohesion: 0.25
+Nodes (8): Social instagram — instagram.com/voesafe, Social linkedin — br.linkedin.com/company/voesafe, Section: Redes Sociais, Link site_cursos — Conheça nossos cursos (voesafe.com.br), Social site_rodape — Site oficial (voesafe.com.br), Link site_topo — Site oficial (cover, voesafe.com.br), Link youtube — Canal no YouTube (youtube.com/@voesafe), Social youtube_social — youtube.com/@voesafe
 
-### Community 3 - "app.js"
+### Community 4 - "app.js"
 Cohesion: 0.29
 Nodes (5): counterObserver, params, revealObserver, source, year
 
-### Community 4 - "Link-in-Bio Profile Avatar"
+### Community 5 - "Link-in-Bio Profile Avatar"
 Cohesion: 0.40
 Nodes (6): Link-in-Bio Profile Avatar, SAFE Escola de Aviacao Brand Identity, SAFE Logo Brandmark, SAFE Escola de Aviacao (Flight School), SAFE Color Palette (Navy, Blue, Teal), Stylized S Wave Symbol
 
-### Community 5 - "Deploy via GitHub Pages (links.voesafe.com)"
-Cohesion: 0.67
-Nodes (3): Deploy via GitHub Pages (links.voesafe.com), Decisão de design: tema claro + mobile-first 480px, Meta tags Open Graph + theme-color claro #eef3fa
-
 ## Knowledge Gaps
-- **16 isolated node(s):** `Aircraft Registration PS-SFH`, `SAFE Color Palette (Navy, Blue, Teal)`, `Link-in-Bio Profile Avatar`, `year`, `revealObserver` (+11 more)
+- **21 isolated node(s):** `Aircraft Registration PS-SFH`, `SAFE Color Palette (Navy, Blue, Teal)`, `Link-in-Bio Profile Avatar`, `year`, `revealObserver` (+16 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **6 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **3 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Seção Links / Acessos rápidos (nav)` connect `Pendências: Forms públicos, analytics, stats removidas, favicon` to `Rede social Instagram (@voesafe)`?**
-  _High betweenness centrality (0.114) - this node is a cross-community bridge._
-- **Why does `Pendências: Forms públicos, analytics, stats removidas, favicon` connect `Pendências: Forms públicos, analytics, stats removidas, favicon` to `Deploy via GitHub Pages (links.voesafe.com)`?**
-  _High betweenness centrality (0.046) - this node is a cross-community bridge._
-- **Why does `Link Canal no YouTube (@voesafe)` connect `Rede social Instagram (@voesafe)` to `Pendências: Forms públicos, analytics, stats removidas, favicon`?**
-  _High betweenness centrality (0.043) - this node is a cross-community bridge._
+- **Why does `index.html — SAFE link-in-bio page` connect `Assets: logo-safe, hero-mc01, favicon, apple-touch-icon` to `Stats/credibility block removed; dormant counter code in app.js`, `Social instagram — instagram.com/voesafe`?**
+  _High betweenness centrality (0.197) - this node is a cross-community bridge._
+- **Why does `Section: Links / Acessos rápidos` connect `Stats/credibility block removed; dormant counter code in app.js` to `Assets: logo-safe, hero-mc01, favicon, apple-touch-icon`, `Social instagram — instagram.com/voesafe`?**
+  _High betweenness centrality (0.159) - this node is a cross-community bridge._
+- **Why does `Section: Redes Sociais` connect `Social instagram — instagram.com/voesafe` to `Assets: logo-safe, hero-mc01, favicon, apple-touch-icon`?**
+  _High betweenness centrality (0.062) - this node is a cross-community bridge._
+- **Are the 3 inferred relationships involving `index.html — SAFE link-in-bio page` (e.g. with `Deploy: GitHub Pages (repo voesafe/safe-links, domain links.voesafe.com)` and `Mandatory Graphify-first workflow rule`) actually correct?**
+  _`index.html — SAFE link-in-bio page` has 3 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 2 inferred relationships involving `SAFE Logo Brandmark` (e.g. with `Link-in-Bio Profile Avatar` and `SAFE Escola de Aviacao Brand Identity`) actually correct?**
   _`SAFE Logo Brandmark` has 2 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `Aircraft Registration PS-SFH`, `SAFE Color Palette (Navy, Blue, Teal)`, `Link-in-Bio Profile Avatar` to the rest of the system?**
-  _19 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _24 weakly-connected nodes found - possible documentation gaps or missing edges._

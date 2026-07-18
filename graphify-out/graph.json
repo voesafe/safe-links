@@ -4,44 +4,30 @@
   "graph": {
     "hyperedges": [
       {
-        "id": "index_link_sections",
-        "label": "Bot\u00f5es de acesso na nav Links",
+        "id": "whatsapp_conversion_funnel",
+        "label": "WhatsApp conversion buttons (campaign + commercial)",
         "nodes": [
           "index_teorico_zero",
           "index_whatsapp_comercial",
-          "index_site_cursos"
+          "claude_utm_katoosh"
         ],
         "relation": "participate_in",
-        "confidence": "EXTRACTED",
-        "confidence_score": 1.0,
+        "confidence": "INFERRED",
+        "confidence_score": 0.85,
         "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html"
       },
       {
-        "id": "index_social_icons",
-        "label": "\u00cdcones da se\u00e7\u00e3o Redes Sociais",
+        "id": "brand_identity_assets",
+        "label": "SAFE brand identity assets (favicon, brand, perfil section)",
         "nodes": [
-          "index_instagram",
-          "index_youtube_social",
-          "index_linkedin",
-          "index_site_rodape"
-        ],
-        "relation": "participate_in",
-        "confidence": "EXTRACTED",
-        "confidence_score": 1.0,
-        "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html"
-      },
-      {
-        "id": "claude_governance",
-        "label": "Regras permanentes do projeto (CLAUDE.md)",
-        "nodes": [
-          "claude_graphify_rule",
-          "claude_safety_rules",
-          "claude_design_decision"
+          "index_favicon",
+          "index_safe_brand",
+          "index_section_perfil"
         ],
         "relation": "form",
         "confidence": "INFERRED",
-        "confidence_score": 0.85,
-        "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md"
+        "confidence_score": 0.75,
+        "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html"
       }
     ]
   },
@@ -55,7 +41,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "hero cover image (hero-mc01.jpg)",
       "id": "assets_hero_mc01_image"
     },
@@ -68,7 +54,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "montaer mc-01 light sport aircraft in flight",
       "id": "assets_hero_mc01_aircraft"
     },
@@ -81,7 +67,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "aircraft registration ps-sfh",
       "id": "assets_hero_mc01_registration"
     },
@@ -94,7 +80,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "blue and yellow brazilian-themed livery",
       "id": "assets_hero_mc01_livery"
     },
@@ -107,7 +93,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "single aircraft against clear blue sky",
       "id": "assets_hero_mc01_flight_scene"
     },
@@ -120,7 +106,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "aspirational aviation branding mood",
       "id": "assets_hero_mc01_branding_mood"
     },
@@ -133,7 +119,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "safe escola de aviacao (flight school brand)",
       "id": "assets_hero_mc01_safe_brand"
     },
@@ -146,7 +132,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "hero cover behind link-in-bio profile",
       "id": "assets_hero_mc01_hero_role"
     },
@@ -159,7 +145,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 4,
+      "community": 5,
       "norm_label": "safe logo brandmark",
       "id": "assets_logo_safe_brandmark"
     },
@@ -172,7 +158,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 4,
+      "community": 5,
       "norm_label": "stylized s wave symbol",
       "id": "assets_logo_safe_symbol"
     },
@@ -185,7 +171,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 4,
+      "community": 5,
       "norm_label": "safe color palette (navy, blue, teal)",
       "id": "assets_logo_safe_palette"
     },
@@ -198,7 +184,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 4,
+      "community": 5,
       "norm_label": "safe escola de aviacao brand identity",
       "id": "assets_logo_safe_brand_identity"
     },
@@ -211,7 +197,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 4,
+      "community": 5,
       "norm_label": "safe escola de aviacao (flight school)",
       "id": "assets_logo_safe_flight_school"
     },
@@ -224,7 +210,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 4,
+      "community": 5,
       "norm_label": "link-in-bio profile avatar",
       "id": "assets_logo_safe_avatar_role"
     },
@@ -234,7 +220,7 @@
       "source_file": "app.js",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 3,
+      "community": 4,
       "norm_label": "app.js",
       "id": "app"
     },
@@ -244,7 +230,7 @@
       "source_file": "app.js",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 3,
+      "community": 4,
       "norm_label": "year",
       "id": "app_year"
     },
@@ -254,7 +240,7 @@
       "source_file": "app.js",
       "source_location": "L4",
       "_origin": "ast",
-      "community": 3,
+      "community": 4,
       "norm_label": "revealobserver",
       "id": "app_revealobserver"
     },
@@ -264,7 +250,7 @@
       "source_file": "app.js",
       "source_location": "L17",
       "_origin": "ast",
-      "community": 3,
+      "community": 4,
       "norm_label": "formatcounter()",
       "id": "app_formatcounter"
     },
@@ -274,7 +260,7 @@
       "source_file": "app.js",
       "source_location": "L21",
       "_origin": "ast",
-      "community": 3,
+      "community": 4,
       "norm_label": "counterobserver",
       "id": "app_counterobserver"
     },
@@ -284,7 +270,7 @@
       "source_file": "app.js",
       "source_location": "L71",
       "_origin": "ast",
-      "community": 3,
+      "community": 4,
       "norm_label": "params",
       "id": "app_params"
     },
@@ -294,7 +280,7 @@
       "source_file": "app.js",
       "source_location": "L72",
       "_origin": "ast",
-      "community": 3,
+      "community": 4,
       "norm_label": "source",
       "id": "app_source"
     },
@@ -307,7 +293,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 8,
+      "community": 6,
       "norm_label": "deploy \u2014 github pages, domain links.voesafe.com",
       "id": "deploy_github_pages"
     },
@@ -320,7 +306,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 8,
       "norm_label": "tracking event safe_link_click (link_name, link_url)",
       "id": "tracking_safe_link_click"
     },
@@ -333,246 +319,259 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 10,
+      "community": 7,
       "norm_label": "readme links reference (official destinations)",
       "id": "readme_links"
     },
     {
-      "label": "Se\u00e7\u00e3o Perfil (header/avatar/nome/handle/bio)",
-      "file_type": "document",
+      "label": "index.html \u2014 SAFE link-in-bio page",
+      "file_type": "code",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
       "source_location": null,
       "source_url": null,
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "index_perfil",
+      "id": "index_page",
       "community": 0,
-      "norm_label": "secao perfil (header/avatar/nome/handle/bio)"
+      "norm_label": "index.html \u2014 safe link-in-bio page"
     },
     {
-      "label": "Se\u00e7\u00e3o Links / Acessos r\u00e1pidos (nav)",
-      "file_type": "document",
+      "label": "SAFE Escola de Avia\u00e7\u00e3o brand identity (@voesafe)",
+      "file_type": "concept",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
       "source_location": null,
       "source_url": null,
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "index_links",
-      "community": 2,
-      "norm_label": "secao links / acessos rapidos (nav)"
-    },
-    {
-      "label": "Se\u00e7\u00e3o Redes Sociais",
-      "file_type": "document",
-      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "index_socials",
+      "id": "index_safe_brand",
       "community": 0,
-      "norm_label": "secao redes sociais"
+      "norm_label": "safe escola de aviacao brand identity (@voesafe)"
     },
     {
-      "label": "Rodap\u00e9 (foot)",
+      "label": "Favicon / site icon (favicon.png + apple-touch-icon.png)",
       "file_type": "document",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
+      "source_location": "head",
       "source_url": null,
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "index_footer",
-      "community": 9,
-      "norm_label": "rodape (foot)"
+      "id": "index_favicon",
+      "community": 0,
+      "norm_label": "favicon / site icon (favicon.png + apple-touch-icon.png)"
     },
     {
-      "label": "Bot\u00e3o Campanha Te\u00f3rico Custo ZERO (WhatsApp 7430)",
-      "file_type": "document",
+      "label": "Section: Perfil (header/profile)",
+      "file_type": "concept",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
+      "source_location": "header.profile",
       "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_section_perfil",
+      "community": 0,
+      "norm_label": "section: perfil (header/profile)"
+    },
+    {
+      "label": "Section: Links / Acessos r\u00e1pidos",
+      "file_type": "concept",
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
+      "source_location": "nav.links",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_section_links",
+      "community": 1,
+      "norm_label": "section: links / acessos rapidos"
+    },
+    {
+      "label": "Section: Redes Sociais",
+      "file_type": "concept",
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
+      "source_location": "section.socials",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_section_socials",
+      "community": 3,
+      "norm_label": "section: redes sociais"
+    },
+    {
+      "label": "Section: Footer",
+      "file_type": "concept",
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
+      "source_location": "footer.foot",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_section_footer",
+      "community": 0,
+      "norm_label": "section: footer"
+    },
+    {
+      "label": "Link teorico_zero \u2014 Campanha Te\u00f3rico Custo ZERO (WhatsApp 19 99600-7430)",
+      "file_type": "concept",
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
+      "source_location": "nav.links a[data-track=teorico_zero]",
+      "source_url": "https://wa.me/5519996007430",
       "captured_at": null,
       "author": null,
       "contributor": null,
       "id": "index_teorico_zero",
-      "community": 2,
-      "norm_label": "botao campanha teorico custo zero (whatsapp 7430)"
+      "community": 1,
+      "norm_label": "link teorico_zero \u2014 campanha teorico custo zero (whatsapp 19 99600-7430)"
     },
     {
-      "label": "Bot\u00e3o Quero me tornar piloto (WhatsApp Comercial 9562)",
-      "file_type": "document",
+      "label": "Link whatsapp_comercial \u2014 Quero me tornar piloto (WhatsApp 12 99706-9562)",
+      "file_type": "concept",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
-      "source_url": null,
+      "source_location": "nav.links a[data-track=whatsapp_comercial]",
+      "source_url": "https://wa.me/5512997069562",
       "captured_at": null,
       "author": null,
       "contributor": null,
       "id": "index_whatsapp_comercial",
-      "community": 2,
-      "norm_label": "botao quero me tornar piloto (whatsapp comercial 9562)"
+      "community": 1,
+      "norm_label": "link whatsapp_comercial \u2014 quero me tornar piloto (whatsapp 12 99706-9562)"
     },
     {
-      "label": "Link Conhe\u00e7a nossos cursos (voesafe.com.br)",
-      "file_type": "document",
+      "label": "Link site_cursos \u2014 Conhe\u00e7a nossos cursos (voesafe.com.br)",
+      "file_type": "concept",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
-      "source_url": null,
+      "source_location": "nav.links a[data-track=site_cursos]",
+      "source_url": "https://voesafe.com.br",
       "captured_at": null,
       "author": null,
       "contributor": null,
       "id": "index_site_cursos",
-      "community": 0,
-      "norm_label": "link conheca nossos cursos (voesafe.com.br)"
+      "community": 3,
+      "norm_label": "link site_cursos \u2014 conheca nossos cursos (voesafe.com.br)"
     },
     {
-      "label": "Link Canal no YouTube (@voesafe)",
-      "file_type": "document",
+      "label": "Link youtube \u2014 Canal no YouTube (youtube.com/@voesafe)",
+      "file_type": "concept",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
-      "source_url": null,
+      "source_location": "nav.links a[data-track=youtube]",
+      "source_url": "https://www.youtube.com/@voesafe",
       "captured_at": null,
       "author": null,
       "contributor": null,
       "id": "index_youtube",
-      "community": 0,
-      "norm_label": "link canal no youtube (@voesafe)"
+      "community": 3,
+      "norm_label": "link youtube \u2014 canal no youtube (youtube.com/@voesafe)"
     },
     {
-      "label": "Link Banco de Talentos (Google Forms)",
-      "file_type": "document",
+      "label": "Link banco_talentos \u2014 Banco de Talentos (Google Forms)",
+      "file_type": "concept",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
-      "source_url": null,
+      "source_location": "nav.links a[data-track=banco_talentos]",
+      "source_url": "https://docs.google.com/forms/d/e/1FAIpQLSdj8ZWWUpoc2XWYH4-sp3vuBlLd6jqjIkDjP-WrftYRy_ClwQ/viewform",
       "captured_at": null,
       "author": null,
       "contributor": null,
       "id": "index_banco_talentos",
-      "community": 2,
-      "norm_label": "link banco de talentos (google forms)"
+      "community": 1,
+      "norm_label": "link banco_talentos \u2014 banco de talentos (google forms)"
     },
     {
-      "label": "Link Trabalhe na SAFETEC (Google Forms)",
-      "file_type": "document",
+      "label": "Link safetec \u2014 Trabalhe na SAFETEC (Google Forms)",
+      "file_type": "concept",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
-      "source_url": null,
+      "source_location": "nav.links a[data-track=safetec]",
+      "source_url": "https://docs.google.com/forms/d/e/1FAIpQLSdiJkFtlzplzwCVAscfft2oVAGrwKvlTaWPZSpX6o_o2rzMuQ/viewform",
       "captured_at": null,
       "author": null,
       "contributor": null,
       "id": "index_safetec",
-      "community": 2,
-      "norm_label": "link trabalhe na safetec (google forms)"
+      "community": 1,
+      "norm_label": "link safetec \u2014 trabalhe na safetec (google forms)"
     },
     {
-      "label": "Rede social Instagram (@voesafe)",
-      "file_type": "document",
+      "label": "Link site_topo \u2014 Site oficial (cover, voesafe.com.br)",
+      "file_type": "concept",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "index_instagram",
-      "community": 0,
-      "norm_label": "rede social instagram (@voesafe)"
-    },
-    {
-      "label": "Rede social YouTube (@voesafe)",
-      "file_type": "document",
-      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "index_youtube_social",
-      "community": 0,
-      "norm_label": "rede social youtube (@voesafe)"
-    },
-    {
-      "label": "Rede social LinkedIn (company/voesafe)",
-      "file_type": "document",
-      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "index_linkedin",
-      "community": 0,
-      "norm_label": "rede social linkedin (company/voesafe)"
-    },
-    {
-      "label": "Link Site oficial no topo (voesafe.com.br)",
-      "file_type": "document",
-      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
-      "source_url": null,
+      "source_location": "header.profile a[data-track=site_topo]",
+      "source_url": "https://voesafe.com.br",
       "captured_at": null,
       "author": null,
       "contributor": null,
       "id": "index_site_topo",
-      "community": 0,
-      "norm_label": "link site oficial no topo (voesafe.com.br)"
+      "community": 3,
+      "norm_label": "link site_topo \u2014 site oficial (cover, voesafe.com.br)"
     },
     {
-      "label": "Link Site oficial no rodap\u00e9 (voesafe.com.br)",
-      "file_type": "document",
+      "label": "Social instagram \u2014 instagram.com/voesafe",
+      "file_type": "concept",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
-      "source_url": null,
+      "source_location": "section.socials a[data-track=instagram]",
+      "source_url": "https://www.instagram.com/voesafe/",
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_instagram",
+      "community": 3,
+      "norm_label": "social instagram \u2014 instagram.com/voesafe"
+    },
+    {
+      "label": "Social youtube_social \u2014 youtube.com/@voesafe",
+      "file_type": "concept",
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
+      "source_location": "section.socials a[data-track=youtube_social]",
+      "source_url": "https://www.youtube.com/@voesafe",
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_youtube_social",
+      "community": 3,
+      "norm_label": "social youtube_social \u2014 youtube.com/@voesafe"
+    },
+    {
+      "label": "Social linkedin \u2014 br.linkedin.com/company/voesafe",
+      "file_type": "concept",
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
+      "source_location": "section.socials a[data-track=linkedin]",
+      "source_url": "https://br.linkedin.com/company/voesafe",
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_linkedin",
+      "community": 3,
+      "norm_label": "social linkedin \u2014 br.linkedin.com/company/voesafe"
+    },
+    {
+      "label": "Social site_rodape \u2014 Site oficial (voesafe.com.br)",
+      "file_type": "concept",
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
+      "source_location": "section.socials a[data-track=site_rodape]",
+      "source_url": "https://voesafe.com.br",
       "captured_at": null,
       "author": null,
       "contributor": null,
       "id": "index_site_rodape",
-      "community": 0,
-      "norm_label": "link site oficial no rodape (voesafe.com.br)"
+      "community": 3,
+      "norm_label": "social site_rodape \u2014 site oficial (voesafe.com.br)"
     },
     {
-      "label": "Meta tags Open Graph + theme-color claro #eef3fa",
-      "file_type": "document",
+      "label": "Open Graph + theme-color light (#eef3fa) meta",
+      "file_type": "concept",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
+      "source_location": "head",
       "source_url": null,
       "captured_at": null,
       "author": null,
       "contributor": null,
       "id": "index_open_graph",
-      "community": 5,
-      "norm_label": "meta tags open graph + theme-color claro #eef3fa"
+      "community": 0,
+      "norm_label": "open graph + theme-color light (#eef3fa) meta"
     },
     {
-      "label": "Workflow obrigat\u00f3rio Graphify-first",
-      "file_type": "rationale",
-      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "claude_graphify_rule",
-      "community": 6,
-      "norm_label": "workflow obrigatorio graphify-first"
-    },
-    {
-      "label": "Regras de execu\u00e7\u00e3o e seguran\u00e7a",
-      "file_type": "rationale",
-      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "claude_safety_rules",
-      "community": 7,
-      "norm_label": "regras de execucao e seguranca"
-    },
-    {
-      "label": "Decis\u00e3o de design: tema claro + mobile-first 480px",
+      "label": "Design decision: light theme + mobile-first 480px column",
       "file_type": "rationale",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
       "source_location": null,
@@ -581,24 +580,76 @@
       "author": null,
       "contributor": null,
       "id": "claude_design_decision",
-      "community": 5,
-      "norm_label": "decisao de design: tema claro + mobile-first 480px"
+      "community": 0,
+      "norm_label": "design decision: light theme + mobile-first 480px column"
     },
     {
-      "label": "Dois contatos WhatsApp ativos (campanha + comercial)",
-      "file_type": "document",
+      "label": "Mandatory Graphify-first workflow rule",
+      "file_type": "rationale",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
       "source_location": null,
       "source_url": null,
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_whatsapp_contacts",
-      "community": 2,
-      "norm_label": "dois contatos whatsapp ativos (campanha + comercial)"
+      "id": "claude_graphify_workflow",
+      "community": 0,
+      "norm_label": "mandatory graphify-first workflow rule"
     },
     {
-      "label": "UTM utm_source=katoosh personaliza bot\u00e3o teorico_zero",
+      "label": "Execution/safety rules: show commands, preserve files",
+      "file_type": "rationale",
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "claude_safety_rules",
+      "community": 0,
+      "norm_label": "execution/safety rules: show commands, preserve files"
+    },
+    {
+      "label": "Deploy: GitHub Pages (repo voesafe/safe-links, domain links.voesafe.com)",
+      "file_type": "concept",
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "claude_deploy",
+      "community": 0,
+      "norm_label": "deploy: github pages (repo voesafe/safe-links, domain links.voesafe.com)"
+    },
+    {
+      "label": "WhatsApp campaign contact +55 19 99600-7430 (teorico_zero)",
+      "file_type": "concept",
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "claude_wa_campaign",
+      "community": 1,
+      "norm_label": "whatsapp campaign contact +55 19 99600-7430 (teorico_zero)"
+    },
+    {
+      "label": "WhatsApp commercial contact +55 12 99706-9562 (whatsapp_comercial)",
+      "file_type": "concept",
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "claude_wa_comercial",
+      "community": 1,
+      "norm_label": "whatsapp commercial contact +55 12 99706-9562 (whatsapp_comercial)"
+    },
+    {
+      "label": "UTM utm_source=katoosh personalizes teorico_zero in app.js",
       "file_type": "concept",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
       "source_location": null,
@@ -607,34 +658,47 @@
       "author": null,
       "contributor": null,
       "id": "claude_utm_katoosh",
-      "community": 2,
-      "norm_label": "utm utm_source=katoosh personaliza botao teorico_zero"
+      "community": 1,
+      "norm_label": "utm utm_source=katoosh personalizes teorico_zero in app.js"
     },
     {
-      "label": "Deploy via GitHub Pages (links.voesafe.com)",
-      "file_type": "document",
+      "label": "Pending: analytics (GA4/GTM/Pixel) not installed \u2014 head placeholders",
+      "file_type": "concept",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
       "source_location": null,
       "source_url": null,
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_deploy",
-      "community": 5,
-      "norm_label": "deploy via github pages (links.voesafe.com)"
+      "id": "claude_pending_analytics",
+      "community": 0,
+      "norm_label": "pending: analytics (ga4/gtm/pixel) not installed \u2014 head placeholders"
     },
     {
-      "label": "Pend\u00eancias: Forms p\u00fablicos, analytics, stats removidas, favicon",
-      "file_type": "document",
+      "label": "Stats/credibility block removed; dormant counter code in app.js",
+      "file_type": "concept",
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
       "source_location": null,
       "source_url": null,
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_pending_items",
-      "community": 2,
-      "norm_label": "pendencias: forms publicos, analytics, stats removidas, favicon"
+      "id": "claude_pending_stats",
+      "community": 1,
+      "norm_label": "stats/credibility block removed; dormant counter code in app.js"
+    },
+    {
+      "label": "Assets: logo-safe, hero-mc01, favicon, apple-touch-icon",
+      "file_type": "concept",
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "claude_assets",
+      "community": 0,
+      "norm_label": "assets: logo-safe, hero-mc01, favicon, apple-touch-icon"
     }
   ],
   "links": [
@@ -860,13 +924,63 @@
     },
     {
       "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "claude_deploy",
+      "target": "index_page"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "claude_design_decision",
+      "target": "index_page"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "claude_graphify_workflow",
+      "target": "index_page"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "claude_safety_rules",
+      "target": "index_page"
+    },
+    {
+      "relation": "references",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
+      "source_location": "head",
       "weight": 1.0,
-      "source": "index_site_topo",
-      "target": "index_perfil"
+      "source": "index_favicon",
+      "target": "index_page"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
+      "source_location": "head",
+      "weight": 1.0,
+      "source": "index_page",
+      "target": "index_open_graph"
     },
     {
       "relation": "references",
@@ -875,8 +989,8 @@
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
       "source_location": null,
       "weight": 1.0,
-      "source": "index_banco_talentos",
-      "target": "index_links"
+      "source": "index_page",
+      "target": "index_safe_brand"
     },
     {
       "relation": "references",
@@ -885,8 +999,8 @@
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
       "source_location": null,
       "weight": 1.0,
-      "source": "index_safetec",
-      "target": "index_links"
+      "source": "index_page",
+      "target": "index_section_footer"
     },
     {
       "relation": "references",
@@ -895,8 +1009,8 @@
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
       "source_location": null,
       "weight": 1.0,
-      "source": "index_site_cursos",
-      "target": "index_links"
+      "source": "index_page",
+      "target": "index_section_links"
     },
     {
       "relation": "references",
@@ -905,8 +1019,8 @@
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
       "source_location": null,
       "weight": 1.0,
-      "source": "index_teorico_zero",
-      "target": "index_links"
+      "source": "index_page",
+      "target": "index_section_perfil"
     },
     {
       "relation": "references",
@@ -915,8 +1029,38 @@
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
       "source_location": null,
       "weight": 1.0,
-      "source": "index_whatsapp_comercial",
-      "target": "index_links"
+      "source": "index_page",
+      "target": "index_section_socials"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_favicon",
+      "target": "index_safe_brand"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "claude_assets",
+      "target": "index_favicon"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "claude_assets",
+      "target": "index_section_perfil"
     },
     {
       "relation": "references",
@@ -925,8 +1069,18 @@
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
       "source_location": null,
       "weight": 1.0,
-      "source": "index_youtube",
-      "target": "index_links"
+      "source": "index_section_perfil",
+      "target": "index_site_topo"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "claude_pending_stats",
+      "target": "index_section_links"
     },
     {
       "relation": "references",
@@ -935,8 +1089,8 @@
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
       "source_location": null,
       "weight": 1.0,
-      "source": "index_instagram",
-      "target": "index_socials"
+      "source": "index_section_links",
+      "target": "index_banco_talentos"
     },
     {
       "relation": "references",
@@ -945,8 +1099,8 @@
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
       "source_location": null,
       "weight": 1.0,
-      "source": "index_linkedin",
-      "target": "index_socials"
+      "source": "index_section_links",
+      "target": "index_safetec"
     },
     {
       "relation": "references",
@@ -955,8 +1109,8 @@
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
       "source_location": null,
       "weight": 1.0,
-      "source": "index_site_rodape",
-      "target": "index_socials"
+      "source": "index_section_links",
+      "target": "index_site_cursos"
     },
     {
       "relation": "references",
@@ -965,8 +1119,68 @@
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
       "source_location": null,
       "weight": 1.0,
-      "source": "index_youtube_social",
-      "target": "index_socials"
+      "source": "index_section_links",
+      "target": "index_teorico_zero"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_section_links",
+      "target": "index_whatsapp_comercial"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_section_links",
+      "target": "index_youtube"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_section_socials",
+      "target": "index_instagram"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_section_socials",
+      "target": "index_linkedin"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_section_socials",
+      "target": "index_site_rodape"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_section_socials",
+      "target": "index_youtube_social"
     },
     {
       "relation": "references",
@@ -985,18 +1199,8 @@
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
       "source_location": null,
       "weight": 1.0,
-      "source": "claude_whatsapp_contacts",
+      "source": "claude_wa_campaign",
       "target": "index_teorico_zero"
-    },
-    {
-      "relation": "conceptually_related_to",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "index_teorico_zero",
-      "target": "index_whatsapp_comercial"
     },
     {
       "relation": "references",
@@ -1005,7 +1209,7 @@
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
       "source_location": null,
       "weight": 1.0,
-      "source": "claude_whatsapp_contacts",
+      "source": "claude_wa_comercial",
       "target": "index_whatsapp_comercial"
     },
     {
@@ -1029,36 +1233,6 @@
       "target": "index_youtube_social"
     },
     {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_pending_items",
-      "target": "index_banco_talentos"
-    },
-    {
-      "relation": "conceptually_related_to",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "index_banco_talentos",
-      "target": "index_safetec"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_pending_items",
-      "target": "index_safetec"
-    },
-    {
       "relation": "shares_data_with",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
@@ -1069,7 +1243,7 @@
       "target": "index_site_rodape"
     },
     {
-      "relation": "rationale_for",
+      "relation": "conceptually_related_to",
       "confidence": "INFERRED",
       "confidence_score": 0.75,
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
@@ -1079,67 +1253,43 @@
       "target": "index_open_graph"
     },
     {
-      "relation": "references",
+      "relation": "conceptually_related_to",
       "confidence": "INFERRED",
       "confidence_score": 0.75,
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
       "source_location": null,
       "weight": 1.0,
-      "source": "claude_pending_items",
+      "source": "claude_pending_analytics",
       "target": "index_open_graph"
-    },
-    {
-      "relation": "conceptually_related_to",
-      "confidence": "INFERRED",
-      "confidence_score": 0.65,
-      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_deploy",
-      "target": "claude_design_decision"
     }
   ],
   "hyperedges": [
     {
-      "id": "index_link_sections",
-      "label": "Bot\u00f5es de acesso na nav Links",
+      "id": "whatsapp_conversion_funnel",
+      "label": "WhatsApp conversion buttons (campaign + commercial)",
       "nodes": [
         "index_teorico_zero",
         "index_whatsapp_comercial",
-        "index_site_cursos"
+        "claude_utm_katoosh"
       ],
       "relation": "participate_in",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
       "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html"
     },
     {
-      "id": "index_social_icons",
-      "label": "\u00cdcones da se\u00e7\u00e3o Redes Sociais",
+      "id": "brand_identity_assets",
+      "label": "SAFE brand identity assets (favicon, brand, perfil section)",
       "nodes": [
-        "index_instagram",
-        "index_youtube_social",
-        "index_linkedin",
-        "index_site_rodape"
-      ],
-      "relation": "participate_in",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html"
-    },
-    {
-      "id": "claude_governance",
-      "label": "Regras permanentes do projeto (CLAUDE.md)",
-      "nodes": [
-        "claude_graphify_rule",
-        "claude_safety_rules",
-        "claude_design_decision"
+        "index_favicon",
+        "index_safe_brand",
+        "index_section_perfil"
       ],
       "relation": "form",
       "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/CLAUDE.md"
+      "confidence_score": 0.75,
+      "source_file": "/Users/macbookpro/Documents/01. C\u00f3digo VSCODE SAFE/safe-links/index.html"
     }
   ],
-  "built_at_commit": "31cccdaed511a30f0c616d2ac4e84024cafd188b"
+  "built_at_commit": "2eaecb36a89a26f8d9e825e2a72cd0aba2224b7c"
 }
