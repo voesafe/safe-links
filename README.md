@@ -8,7 +8,7 @@ Landing page oficial de links da SAFE Escola de Aviação.
 - `styles.css`: identidade visual e responsividade
 - `app.js`: animações, contadores, rastreamento e personalização por UTM
 - `assets/logo-safe.png`: logo
-- `assets/hero-mc01.jpg`: imagem principal
+- `assets/hero-p-mentor.jpg`: imagem principal (capa, Tecnam P-Mentor PS-SFP)
 
 ## Testar no computador
 

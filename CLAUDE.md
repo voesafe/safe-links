@@ -17,7 +17,7 @@ Página **link-in-bio mobile-first** da **SAFE Escola de Aviação**, para uso n
 - `index.html` — estrutura da página (perfil, links, redes, rodapé)
 - `styles.css` — CSS mobile-first, tema claro (base = telefone; media queries só ampliam)
 - `app.js` — reveal ao rolar, contadores animados, rastreamento `data-track` e personalização por UTM (o UTM `katoosh` altera `.link__title`/`.link__sub` do botão `whatsapp_hero`)
-- `assets/` — `logo-safe.png` (avatar/marca), `hero-mc01.jpg` (capa, aeronave Montaer MC-01), `favicon.png` (512) e `apple-touch-icon.png` (180), gerados do logo
+- `assets/` — `logo-safe.png` (avatar/marca), `hero-p-mentor.jpg` (capa, aeronave Tecnam P-Mentor PS-SFP; otimizada p/ web ~1600px), `favicon.png` (512) e `apple-touch-icon.png` (180), gerados do logo
 - `graphify-out/` — grafo de conhecimento do projeto (ver abaixo)
 
 ---
