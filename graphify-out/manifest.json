@@ -1,8 +1,8 @@
 {
   "app.js": {
-    "mtime": 1784379927.0507362,
-    "ast_hash": "7da6c3b140baa1276b2902e4d2089793",
-    "semantic_hash": "7da6c3b140baa1276b2902e4d2089793"
+    "mtime": 1784466475.4539368,
+    "ast_hash": "814e817b50ffb4af80f569ce86d89ab9",
+    "semantic_hash": "814e817b50ffb4af80f569ce86d89ab9"
   },
   "README.md": {
     "mtime": 1784386950.4441836,
@@ -10,9 +10,9 @@
     "semantic_hash": "ef8fc5e3c3a89b3b5e7bd13cd936daf1"
   },
   "index.html": {
-    "mtime": 1784386922.451081,
-    "ast_hash": "321c44b2eac80ba1e1d0cb83c6806c1d",
-    "semantic_hash": "321c44b2eac80ba1e1d0cb83c6806c1d"
+    "mtime": 1784466634.465703,
+    "ast_hash": "afab96ca483a1a38103dce45230a10b5",
+    "semantic_hash": "afab96ca483a1a38103dce45230a10b5"
   },
   "assets/logo-safe.png": {
     "mtime": 1784387246.0,
@@ -20,9 +20,9 @@
     "semantic_hash": "ee2a9bbfed76b53978e77e90aed2c81f"
   },
   "CLAUDE.md": {
-    "mtime": 1784386944.5084603,
-    "ast_hash": "ba6a7afded32ca40dc92aca403662bd4",
-    "semantic_hash": "ba6a7afded32ca40dc92aca403662bd4"
+    "mtime": 1784466741.726335,
+    "ast_hash": "a5d243c37a87e287a68f8d5835fa6016",
+    "semantic_hash": "a5d243c37a87e287a68f8d5835fa6016"
   },
   "assets/apple-touch-icon.png": {
     "mtime": 1784386116.203819,

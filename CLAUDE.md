@@ -13,10 +13,18 @@ Página **link-in-bio mobile-first** da **SAFE Escola de Aviação**, para uso n
 
 **Padrão visual (decisão):** tema **claro** SAFE — fundo claro (`--bg-top #eef3fa` → `--bg-bottom #f8fafc`), marinho (`--navy #142240`) só como cor de texto/acento, azul/teal da marca nos ícones e degradês. **Nada de fundo escuro.** Coluna central mobile-first com `max-width: 480px`. Colunas de grid usam `minmax(0, 1fr)` e o `body` tem `overflow-x: hidden` (guarda contra transbordo).
 
+**Decisões de UX (auditoria jul/2026):**
+- CTA da campanha (`teorico_zero`) em **verde sólido com texto branco** — único botão dominante; o comercial fica em card branco com ícone verde.
+- Header compacto (capa `160px`, bio de 1 linha) para o CTA da campanha ficar **acima da dobra** no in-app browser do Instagram; cidades foram para o rodapé.
+- `.reveal` só oculta com `html.js` (classe adicionada na 1ª linha do `app.js`) — **sem JS a página fica 100% visível** (nunca alterar isso para `.reveal` puro).
+- Sem selo de "verificado" falso — o badge do nome é um **ícone de avião** (decolagem).
+- `app.js` **propaga parâmetros UTM** da URL para os links de domínios `voesafe` (atribuição no GA4 do site); WhatsApp/Forms/redes não recebem UTM.
+- Sem `background-attachment: fixed` (jank no iOS Safari). Alvos de toque ≥44px. `:focus-visible` com anel azul.
+
 **Arquivos principais:**
 - `index.html` — estrutura da página (perfil, links, redes, rodapé)
 - `styles.css` — CSS mobile-first, tema claro (base = telefone; media queries só ampliam)
-- `app.js` — reveal ao rolar, contadores animados, rastreamento `data-track` e personalização por UTM (o UTM `katoosh` altera `.link__title`/`.link__sub` do botão `whatsapp_hero`)
+- `app.js` — classe `js` no `<html>` (gating do reveal), reveal ao rolar, contadores animados (dormentes), rastreamento `data-track`, personalização por UTM (`katoosh` altera o botão `teorico_zero`) e propagação de UTMs para links `voesafe`
 - `assets/` — `logo-safe.png` (avatar/marca), `hero-p-mentor.jpg` (capa, aeronave Tecnam P-Mentor PS-SFP; otimizada p/ web ~1600px), `favicon.png` (512) e `apple-touch-icon.png` (180), gerados do logo
 - `graphify-out/` — grafo de conhecimento do projeto (ver abaixo)
 

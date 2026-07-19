@@ -1,3 +1,9 @@
+/*
+  Marca que o JS está ativo. O CSS só esconde os elementos .reveal quando
+  html.js existe — sem JS (in-app browsers instáveis), tudo fica visível.
+*/
+document.documentElement.classList.add("js");
+
 const year = document.querySelector("#year");
 year.textContent = new Date().getFullYear();
 
@@ -79,4 +85,28 @@ if (source === "katoosh") {
     if (sub) sub.textContent = "Condição especial dos Irmãos Katoosh";
     campaignButton.href = "https://wa.me/5519996007430?text=Ol%C3%A1%2C%20vim%20pelos%20Irm%C3%A3os%20Katoosh%20e%20quero%20o%20Te%C3%B3rico%20com%20Custo%20ZERO%20da%20SAFE.";
   }
+}
+
+/*
+  Propaga os parâmetros UTM da bio para os links dos sites da SAFE.
+  Assim o GA4 do site principal atribui a visita ao Instagram/bio.
+  Só afeta domínios voesafe (não polui WhatsApp, Forms, YouTube etc.).
+*/
+const utms = new URLSearchParams();
+params.forEach((value, key) => {
+  if (key.toLowerCase().startsWith("utm_")) utms.append(key, value);
+});
+
+if ([...utms.keys()].length > 0) {
+  document.querySelectorAll('a[href^="http"]').forEach((link) => {
+    try {
+      const url = new URL(link.href);
+      if (url.hostname === "voesafe.com.br" || url.hostname.endsWith(".voesafe.com.br") || url.hostname.endsWith(".voesafe.com")) {
+        utms.forEach((value, key) => url.searchParams.set(key, value));
+        link.href = url.toString();
+      }
+    } catch (e) {
+      /* URL inválida — ignora */
+    }
+  });
 }
