@@ -20,8 +20,9 @@
 
   --card: #ffffff;
   --line: rgba(20, 34, 64, 0.09);
-  --shadow-sm: 0 4px 14px rgba(20, 34, 64, 0.06);
-  --shadow-md: 0 14px 34px rgba(20, 34, 64, 0.10);
+  /* Sombras em duas camadas: contato (curta) + ambiente (difusa) */
+  --shadow-sm: 0 1px 2px rgba(20, 34, 64, 0.05), 0 6px 18px rgba(20, 34, 64, 0.07);
+  --shadow-md: 0 2px 4px rgba(20, 34, 64, 0.06), 0 16px 36px rgba(20, 34, 64, 0.12);
   --shadow-lg: 0 22px 60px rgba(20, 34, 64, 0.14);
   --radius: 20px;
 }
@@ -115,18 +116,20 @@ svg {
   -webkit-backdrop-filter: blur(10px);
 }
 
+/* Anel degradê da marca (azul → teal), estilo stories */
 .profile__avatar {
-  width: 112px; height: 112px;
+  width: 114px; height: 114px;
   margin: -66px auto 0;
   position: relative;
   border-radius: 50%;
-  padding: 5px;
-  background: var(--white);
+  padding: 4px;
+  background: linear-gradient(135deg, var(--blue-bright), var(--teal-bright));
   box-shadow: var(--shadow-md);
 }
 
 .profile__avatar img {
   width: 100%; height: 100%;
+  border: 4px solid var(--white);
   border-radius: 50%;
   object-fit: cover;
   background: #fff;
@@ -135,7 +138,8 @@ svg {
 .profile__id { margin-top: 12px; }
 
 .profile__name {
-  display: inline-flex;
+  display: flex;
+  justify-content: center;
   align-items: center;
   gap: 7px;
   margin: 0;
@@ -153,10 +157,14 @@ svg {
 }
 
 .profile__handle {
-  margin: 4px 0 0;
-  font-size: 0.92rem;
+  display: inline-block;
+  margin: 7px 0 0;
+  padding: 4px 13px;
+  font-size: 0.85rem;
   font-weight: 700;
   color: var(--blue);
+  background: rgba(90, 169, 214, 0.12);
+  border-radius: 999px;
 }
 
 .profile__bio {
@@ -208,6 +216,14 @@ svg {
   border-radius: 14px;
   color: var(--navy);
   background: linear-gradient(135deg, rgba(90, 169, 214, 0.18), rgba(91, 189, 184, 0.16));
+  transition: background 0.22s ease, color 0.22s ease;
+}
+
+@media (hover: hover) {
+  .link:not(.link--wa):hover .link__icon {
+    color: var(--white);
+    background: linear-gradient(135deg, var(--blue-bright), var(--teal-bright));
+  }
 }
 
 .link__icon svg { width: 24px; height: 24px; }
@@ -257,6 +273,23 @@ svg {
   border-color: transparent;
   background: linear-gradient(135deg, #23c25f, #128c4b);
   box-shadow: 0 12px 30px rgba(18, 140, 75, 0.35);
+  overflow: hidden; /* contém o brilho deslizante */
+}
+
+/* Reflexo de luz que atravessa o botão a cada ~4,5s */
+.link--wa::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(105deg, transparent 42%, rgba(255, 255, 255, 0.32) 50%, transparent 58%);
+  transform: translateX(-160%) skewX(-18deg);
+  animation: wa-sheen 4.5s ease-in-out infinite;
+}
+
+@keyframes wa-sheen {
+  0%, 72% { transform: translateX(-160%) skewX(-18deg); }
+  88%, 100% { transform: translateX(160%) skewX(-18deg); }
 }
 
 .link--wa .link__icon {
@@ -333,6 +366,19 @@ svg {
   font-size: 0.78rem;
   line-height: 1.35;
   color: var(--muted);
+}
+
+/* ---------- Trilha de voo (divisor decorativo) ---------- */
+.flightpath {
+  display: flex;
+  justify-content: center;
+  margin: -6px 0;
+  color: rgba(20, 34, 64, 0.28);
+}
+
+.flightpath svg {
+  width: 230px;
+  height: 46px;
 }
 
 /* ---------- Redes ---------- */

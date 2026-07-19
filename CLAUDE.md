@@ -20,6 +20,7 @@ Página **link-in-bio mobile-first** da **SAFE Escola de Aviação**, para uso n
 - Sem selo de "verificado" falso — o badge do nome é um **ícone de avião** (decolagem).
 - `app.js` **propaga parâmetros UTM** da URL para os links de domínios `voesafe` (atribuição no GA4 do site); WhatsApp/Forms/redes não recebem UTM.
 - Sem `background-attachment: fixed` (jank no iOS Safari). Alvos de toque ≥44px. `:focus-visible` com anel azul.
+- **Flourishes visuais:** anel degradê azul→teal no avatar (estilo stories), brilho deslizante no CTA da campanha (`wa-sheen`, ~4,5s), trilha de voo pontilhada com aviãozinho como divisor antes das redes (`.flightpath`), `@voesafe` em chip, sombras em 2 camadas, hover dos ícones com degradê da marca.
 
 **Arquivos principais:**
 - `index.html` — estrutura da página (perfil, links, redes, rodapé)
