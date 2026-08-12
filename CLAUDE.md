@@ -14,8 +14,7 @@ Página **link-in-bio mobile-first** da **SAFE Escola de Aviação**, para uso n
 **Padrão visual (decisão):** tema **claro** SAFE — fundo claro (`--bg-top #eef3fa` → `--bg-bottom #f8fafc`), marinho (`--navy #142240`) só como cor de texto/acento, azul/teal da marca nos ícones e degradês. **Nada de fundo escuro.** Coluna central mobile-first com `max-width: 480px`. Colunas de grid usam `minmax(0, 1fr)` e o `body` tem `overflow-x: hidden` (guarda contra transbordo).
 
 **Decisões de UX (auditoria jul/2026):**
-- CTA da campanha (`teorico_zero`) em **verde sólido com texto branco** — único botão dominante; o comercial fica em card branco com ícone verde.
-- Header compacto (capa `160px`, bio de 1 linha) para o CTA da campanha ficar **acima da dobra** no in-app browser do Instagram; cidades foram para o rodapé.
+- Header compacto (capa `160px`, bio de 1 linha); cidades foram para o rodapé.
 - `.reveal` só oculta com `html.js` (classe adicionada na 1ª linha do `app.js`) — **sem JS a página fica 100% visível** (nunca alterar isso para `.reveal` puro).
 - Sem selo de "verificado" falso — o badge do nome é um **ícone de avião** (decolagem).
 - `app.js` **propaga parâmetros UTM** da URL para os links de domínios `voesafe` (atribuição no GA4 do site); WhatsApp/Forms/redes não recebem UTM.
@@ -76,11 +75,11 @@ Este projeto tem um grafo de conhecimento Graphify em `graphify-out/`. Use-o com
 
 ---
 
-## Contatos de WhatsApp (2 números ativos)
+## Contatos de WhatsApp (1 número ativo)
 
-- **Campanha no ar (destaque máximo)** — botão `data-track="teorico_zero"` (`.link--wa .link--pulse`) → **+55 19 99600-7430**, msg "Quero o Teórico com Custo ZERO da SAFE e vim pelo Instagram". É a campanha ativa; deve ser o botão mais chamativo.
 - **Comercial** — botão `data-track="whatsapp_comercial"` → **+55 12 99706-9562**, msg "Olá! Quero me tornar piloto na SAFE, vim pelo Instagram."
-- UTM `?utm_source=katoosh` personaliza o botão da campanha (`teorico_zero`) em `app.js`.
+
+**Removido (ago/2026):** o CTA da campanha "Teórico com Custo ZERO" (`data-track="teorico_zero"`, WhatsApp +55 19 99600-7430) foi retirado do `index.html` a pedido — campanha encerrada. A personalização por UTM `?utm_source=katoosh` que alterava esse botão também foi removida do `app.js`. As classes CSS `.link--wa`/`.link--pulse`/`wa-sheen` em `styles.css` ficaram sem uso (não removidas).
 
 ## Pendências conhecidas
 

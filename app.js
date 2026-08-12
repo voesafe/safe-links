@@ -67,25 +67,7 @@ document.querySelectorAll("[data-track]").forEach((link) => {
   });
 });
 
-/*
-  Personalização simples por UTM.
-  Exemplo:
-  links.voesafe.com/?utm_source=katoosh
-
-  Você pode criar novas regras conforme as campanhas.
-*/
 const params = new URLSearchParams(window.location.search);
-const source = (params.get("utm_source") || "").toLowerCase();
-
-if (source === "katoosh") {
-  // O botão de destaque (campanha Teórico Custo ZERO) tem data-track="teorico_zero".
-  const campaignButton = document.querySelector('[data-track="teorico_zero"]');
-  if (campaignButton) {
-    const sub = campaignButton.querySelector(".link__sub");
-    if (sub) sub.textContent = "Condição especial dos Irmãos Katoosh";
-    campaignButton.href = "https://wa.me/5519996007430?text=Ol%C3%A1%2C%20vim%20pelos%20Irm%C3%A3os%20Katoosh%20e%20quero%20o%20Te%C3%B3rico%20com%20Custo%20ZERO%20da%20SAFE.";
-  }
-}
 
 /*
   Propaga os parâmetros UTM da bio para os links dos sites da SAFE.
