@@ -1,3 +1,6 @@
+# Segredos locais — nunca versionar
+openrouter-key.txt
+
 # OS
 .DS_Store
 Thumbs.db

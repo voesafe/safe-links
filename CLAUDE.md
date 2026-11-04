@@ -15,6 +15,7 @@ Página **link-in-bio mobile-first** da **SAFE Escola de Aviação**, para uso n
 
 **Decisões de UX (auditoria jul/2026):**
 - Header compacto (capa `160px`, bio de 1 linha); cidades foram para o rodapé.
+- **Rejeitado pelo usuário (nov/2026):** repaginada com capa 216px de cantos arredondados, CTA verde grande "Comece aqui" e rótulo "Explore a SAFE". Foi revertida; o visual anterior é o preferido. Não repetir essa direção.
 - `.reveal` só oculta com `html.js` (classe adicionada na 1ª linha do `app.js`) — **sem JS a página fica 100% visível** (nunca alterar isso para `.reveal` puro).
 - Sem selo de "verificado" falso — o badge do nome é um **ícone de avião** (decolagem).
 - `app.js` **propaga parâmetros UTM** da URL para os links de domínios `voesafe` (atribuição no GA4 do site); WhatsApp/Forms/redes não recebem UTM.
@@ -26,6 +27,7 @@ Página **link-in-bio mobile-first** da **SAFE Escola de Aviação**, para uso n
 - `index.html` — estrutura da página (perfil, links, redes, rodapé)
 - `styles.css` — CSS mobile-first, tema claro (base = telefone; media queries só ampliam)
 - `app.js` — classe `js` no `<html>` (gating do reveal), reveal ao rolar, contadores animados (dormentes), rastreamento `data-track`, personalização por UTM (`katoosh` altera o botão `teorico_zero`) e propagação de UTMs para links `voesafe`
+- `assets/hero-p-mentor.mp4` — vídeo da capa (5s, gerado por image-to-video via OpenRouter/Kling a partir da foto, 960px, ~370KB, loop ida-e-volta, sem áudio). Tag `<video class="profile__cover-video">` sobre a foto (fallback); escondido com `prefers-reduced-motion`. Chave do OpenRouter fica em `openrouter-key.txt` (no `.gitignore`, nunca versionar).
 - `assets/` — `logo-safe.png` (avatar/marca), `hero-p-mentor.jpg` (capa, aeronave Tecnam P-Mentor PS-SFP; otimizada p/ web ~1600px), `favicon.png` (512) e `apple-touch-icon.png` (180), gerados do logo
 - `graphify-out/` — grafo de conhecimento do projeto (ver abaixo)
 
@@ -86,3 +88,19 @@ Este projeto tem um grafo de conhecimento Graphify em `graphify-out/`. Use-o com
 - Confirmar que os Google Forms (Banco de Talentos e SAFETEC) estão **publicados/aceitando respostas públicas** — o link do Banco de Talentos veio com `?usp=publish-editor` (link de edição); foi normalizado para `/viewform`.
 - Analytics (GA4/GTM/Meta Pixel) ainda não instalados — placeholders no `<head>` do `index.html`.
 - Bloco de estatísticas (horas de voo, anos, CIAC, frota) removido nesta fase — só botões. O código de contador em `app.js` está dormente, pronto se voltar.
+
+## Modelos dos subagentes
+
+Ao abrir qualquer subagente (ferramenta Agent), defina o parâmetro `model` explicitamente. Sem ele, o subagente herda o modelo da sessão, que costuma ser mais caro do que o necessário.
+
+- **Haiku** (`model: "haiku"`): só busca, listagem e conferência simples. Exemplos: achar onde algo é usado, listar arquivos, checar se um texto existe, conferir um valor.
+- **Sonnet** (`model: "sonnet"`): todo o resto. Escrever e editar código, rodar testes, varreduras com muitas regras, correções, documentação.
+- **Opus** (`model: "opus"`): só como conselheiro, em decisões ou revisões importantes. Exemplos: revisar um diff grande antes de aceitar, avaliar uma escolha de arquitetura, mexer em regra de negócio, dinheiro, permissões, segurança ou migrações de banco. Não usar o tempo todo.
+
+Por quê: o Haiku erra mais em tarefa com muitas regras (varreduras de 30+ casos, edição em dezenas de arquivos), então não o use nelas. O Opus só vale onde o custo compensa.
+
+Outras regras:
+- Não delegue o que se resolve em poucas chamadas. Subagente só para trabalho independente, paralelo ou que exija ler muitos arquivos.
+- Ao delegar, escreva um briefing completo: objetivo, o que já foi descartado e quais arquivos olhar. O subagente só conhece o que está no briefing.
+- Ao terminar, resuma o resultado em poucas linhas, sem colar a saída inteira do subagente.
+- Se o usuário pedir um modelo específico para uma tarefa, a instrução dele vale mais que esta regra.
