@@ -444,24 +444,25 @@ svg.glyph {
 
 /* ---------- Reveal (com stagger) ----------
    Só esconde quando html.js existe (classe definida pelo app.js).
-   Sem JS, o conteúdo permanece visível — nunca uma página em branco. */
-.js .reveal {
-  opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 0.6s ease, transform 0.6s ease;
+   Sem JS, o conteúdo permanece visível — nunca uma página em branco.
+   É uma animação com a propriedade `translate` (e não `transform`):
+   assim não sobrescreve o transform/transition de :hover e :active
+   dos .link, que ficavam sem resposta ao toque. */
+.js .reveal { opacity: 0; }
+
+.js .reveal.is-visible { animation: reveal-in 0.6s ease both; }
+
+@keyframes reveal-in {
+  from { opacity: 0; translate: 0 18px; }
+  to   { opacity: 1; translate: 0 0; }
 }
 
-.js .reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.links .reveal:nth-child(1).is-visible { transition-delay: 0.02s; }
-.links .reveal:nth-child(2).is-visible { transition-delay: 0.07s; }
-.links .reveal:nth-child(3).is-visible { transition-delay: 0.12s; }
-.links .reveal:nth-child(4).is-visible { transition-delay: 0.17s; }
-.links .reveal:nth-child(5).is-visible { transition-delay: 0.22s; }
-.links .reveal:nth-child(6).is-visible { transition-delay: 0.27s; }
+.links .reveal:nth-child(1).is-visible { animation-delay: 0.02s; }
+.links .reveal:nth-child(2).is-visible { animation-delay: 0.07s; }
+.links .reveal:nth-child(3).is-visible { animation-delay: 0.12s; }
+.links .reveal:nth-child(4).is-visible { animation-delay: 0.17s; }
+.links .reveal:nth-child(5).is-visible { animation-delay: 0.22s; }
+.links .reveal:nth-child(6).is-visible { animation-delay: 0.27s; }
 
 /* ---------- Telas maiores: só respira mais ---------- */
 @media (min-width: 600px) {
@@ -477,5 +478,5 @@ svg.glyph {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-  .js .reveal { opacity: 1; transform: none; }
+  .js .reveal { opacity: 1; }
 }

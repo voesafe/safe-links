@@ -16,7 +16,7 @@ Página **link-in-bio mobile-first** da **SAFE Escola de Aviação**, para uso n
 **Decisões de UX (auditoria jul/2026):**
 - Header compacto (capa `160px`, bio de 1 linha); cidades foram para o rodapé.
 - **Rejeitado pelo usuário (nov/2026):** repaginada com capa 216px de cantos arredondados, CTA verde grande "Comece aqui" e rótulo "Explore a SAFE". Foi revertida; o visual anterior é o preferido. Não repetir essa direção.
-- `.reveal` só oculta com `html.js` (classe adicionada na 1ª linha do `app.js`) — **sem JS a página fica 100% visível** (nunca alterar isso para `.reveal` puro).
+- `.reveal` só oculta com `html.js` (classe adicionada na 1ª linha do `app.js`) — **sem JS a página fica 100% visível** (nunca alterar isso para `.reveal` puro). O reveal é uma animação (`reveal-in`) com a propriedade `translate`, **não** `transform`: o `transform` fica livre para o `:active`/`:hover` dos `.link` (antes o toque não respondia porque `.is-visible` fixava `transform`).
 - Sem selo de "verificado" falso — o badge do nome é um **ícone de avião** (decolagem).
 - `app.js` **propaga parâmetros UTM** da URL para os links de domínios `voesafe` (atribuição no GA4 do site); WhatsApp/Forms/redes não recebem UTM.
 - Sem `background-attachment: fixed` (jank no iOS Safari). Alvos de toque ≥44px. `:focus-visible` com anel azul.
@@ -76,6 +76,12 @@ Este projeto tem um grafo de conhecimento Graphify em `graphify-out/`. Use-o com
 | Reconstruir do zero | `/graphify .` |
 
 ---
+
+## Campanha temporária — Black November (nov/2026)
+
+Exceção **temporária** à regra de tema claro: visual preto + dourado, ativado por `data-campanha="black-november"` no `<html>`, com tudo em `black-november.css` (escopado nesse atributo). Blocos exclusivos têm a classe `bn-only` (faixa animada `.bn-ticker` e card CTA `.link--bn` → `https://voesafe.com.br/black-november/`, `data-track="black_november"`); eles são escondidos por `html:not([data-campanha="black-november"]) .bn-only`, então **só remover o atributo já desliga tudo** (testado). O `index.html` também trocou `theme-color`/`color-scheme`, `<title>`, `description` e `og:title`/`og:description` (um comentário no `<head>` lista os valores normais). Decisão: o botão do WhatsApp **mantém o verde** (dourado fica reservado ao card da campanha, para ele se destacar).
+
+**Para voltar ao normal:** `git checkout pre-black-november -- index.html` e apagar `black-november.css` (o `styles.css` não é da campanha — a correção do reveal fica). Tag de restauro: `pre-black-november` (commit `a5fb04c`).
 
 ## Contatos de WhatsApp (1 número ativo)
 
