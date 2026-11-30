@@ -77,11 +77,11 @@ Este projeto tem um grafo de conhecimento Graphify em `graphify-out/`. Use-o com
 
 ---
 
-## Campanha temporária — Black November (nov/2026)
+## Campanhas temporárias (histórico)
 
-Exceção **temporária** à regra de tema claro: visual preto + dourado, ativado por `data-campanha="black-november"` no `<html>`, com tudo em `black-november.css` (escopado nesse atributo). Blocos exclusivos têm a classe `bn-only` (faixa animada `.bn-ticker` e card CTA `.link--bn` → `https://voesafe.com.br/black-november/`, `data-track="black_november"`); eles são escondidos por `html:not([data-campanha="black-november"]) .bn-only`, então **só remover o atributo já desliga tudo** (testado). O `index.html` também trocou `theme-color`/`color-scheme`, `<title>`, `description` e `og:title`/`og:description` (um comentário no `<head>` lista os valores normais). Decisão: o botão do WhatsApp **mantém o verde** (dourado fica reservado ao card da campanha, para ele se destacar).
+**Black November (nov/2026) — ENCERRADA em 30/11/2026.** Foi uma exceção temporária à regra de tema claro (preto + dourado, faixa animada e card CTA → `voesafe.com.br/black-november/`), isolada em `black-november.css` e num atributo `data-campanha` no `<html>`. O layout normal foi restaurado com `git checkout pre-black-november -- index.html` e o CSS da campanha foi apagado. A versão da campanha continua no histórico do git (commit `aa71f11`) e a tag `pre-black-november` (`a5fb04c`) marca o visual normal.
 
-**Para voltar ao normal:** `git checkout pre-black-november -- index.html` e apagar `black-november.css` (o `styles.css` não é da campanha — a correção do reveal fica). Tag de restauro: `pre-black-november` (commit `a5fb04c`).
+**Padrão para próximas campanhas (reaproveitável):** CSS num arquivo próprio escopado por `html[data-campanha="..."]`, blocos exclusivos com classe `*-only` escondidos por `html:not([data-campanha="..."]) .x-only`, e uma tag git `pre-<campanha>` antes de começar. Assim desligar = remover o atributo (ou restaurar `index.html` pela tag). O `styles.css` nunca recebe estilo de campanha.
 
 ## Contatos de WhatsApp (1 número ativo)
 
