@@ -85,7 +85,7 @@ Este projeto tem um grafo de conhecimento Graphify em `graphify-out/`. Use-o com
 
 ## Contatos de WhatsApp (1 número ativo)
 
-- **Comercial** — botão `data-track="whatsapp_comercial"` → **+55 12 99706-9562**, msg "Olá! Quero me tornar piloto na SAFE, vim pelo Instagram."
+- **Comercial** — botão `data-track="whatsapp_comercial"` → **+55 19 99600-7430**, msg "Olá! Quero me tornar piloto na SAFE, vim pelo Instagram." (Trocado em 28/12/2026; antes era +55 12 99706-9562.)
 
 **Removido (ago/2026):** o CTA da campanha "Teórico com Custo ZERO" (`data-track="teorico_zero"`, WhatsApp +55 19 99600-7430) foi retirado do `index.html` a pedido — campanha encerrada. A personalização por UTM `?utm_source=katoosh` que alterava esse botão também foi removida do `app.js`. As classes CSS `.link--wa`/`.link--pulse`/`wa-sheen` em `styles.css` ficaram sem uso (não removidas).
 

@@ -32,7 +32,7 @@ Para evitar limitações locais do navegador, também pode usar a extensão **Li
 Todos os botões já apontam para destinos oficiais (não há mais `href="#"`):
 
 - WhatsApp campanha (Teórico Custo ZERO): `+55 19 99600-7430`
-- WhatsApp comercial (quero ser piloto) + botão flutuante: `+55 12 99706-9562`
+- WhatsApp comercial (quero ser piloto) + botão flutuante: `+55 19 99600-7430`
 - Cursos: `voesafe.com.br`
 - YouTube: `youtube.com/@voesafe`
 - Banco de Talentos e SAFETEC: Google Forms
