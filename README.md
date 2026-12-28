@@ -35,7 +35,7 @@ Todos os botões já apontam para destinos oficiais (não há mais `href="#"`):
 - WhatsApp comercial (quero ser piloto) + botão flutuante: `+55 19 99600-7430`
 - Cursos: `voesafe.com.br`
 - YouTube: `youtube.com/@voesafe`
-- Banco de Talentos e SAFETEC: Google Forms
+- Banco de Talentos: Google Forms
 - LinkedIn: `br.linkedin.com/company/voesafe`
 
 > Verifique se os Google Forms estão publicados e aceitando respostas públicas.

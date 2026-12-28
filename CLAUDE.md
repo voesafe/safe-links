@@ -21,7 +21,7 @@ Página **link-in-bio mobile-first** da **SAFE Escola de Aviação**, para uso n
 - `app.js` **propaga parâmetros UTM** da URL para os links de domínios `voesafe` (atribuição no GA4 do site); WhatsApp/Forms/redes não recebem UTM.
 - Sem `background-attachment: fixed` (jank no iOS Safari). Alvos de toque ≥44px. `:focus-visible` com anel azul.
 - **Flourishes visuais:** anel degradê azul→teal no avatar (estilo stories), brilho deslizante no CTA da campanha (`wa-sheen`, ~4,5s), trilha de voo pontilhada com aviãozinho como divisor antes das redes (`.flightpath`), `@voesafe` em chip, sombras em 2 camadas.
-- **Ícones (decisão):** glifos **oficiais** para marcas (WhatsApp, YouTube, Instagram, LinkedIn — `svg.glyph`, preenchidos) e ícones semânticos para o resto (capelo = cursos, crachá = talentos, chave = SAFETEC). Tiles dos cards em **degradê SAFE (`#3d8fc2`→`#2f9d97`) com ícone branco**; hover aprofunda para navy→azul. Nunca voltar aos desenhos aproximados.
+- **Ícones (decisão):** glifos **oficiais** para marcas (WhatsApp, YouTube, Instagram, LinkedIn — `svg.glyph`, preenchidos) e ícones semânticos para o resto (capelo = cursos, crachá = talentos). Tiles dos cards em **degradê SAFE (`#3d8fc2`→`#2f9d97`) com ícone branco**; hover aprofunda para navy→azul. Nunca voltar aos desenhos aproximados.
 
 **Arquivos principais:**
 - `index.html` — estrutura da página (perfil, links, redes, rodapé)
@@ -89,9 +89,11 @@ Este projeto tem um grafo de conhecimento Graphify em `graphify-out/`. Use-o com
 
 **Removido (ago/2026):** o CTA da campanha "Teórico com Custo ZERO" (`data-track="teorico_zero"`, WhatsApp +55 19 99600-7430) foi retirado do `index.html` a pedido — campanha encerrada. A personalização por UTM `?utm_source=katoosh` que alterava esse botão também foi removida do `app.js`. As classes CSS `.link--wa`/`.link--pulse`/`wa-sheen` em `styles.css` ficaram sem uso (não removidas).
 
+**Removido (28/12/2026):** o botão "Trabalhe na SAFETEC" (`data-track="safetec"`, Google Forms) foi retirado do `index.html` a pedido.
+
 ## Pendências conhecidas
 
-- Confirmar que os Google Forms (Banco de Talentos e SAFETEC) estão **publicados/aceitando respostas públicas** — o link do Banco de Talentos veio com `?usp=publish-editor` (link de edição); foi normalizado para `/viewform`.
+- Confirmar que o Google Forms do Banco de Talentos está **publicado/aceitando respostas públicas** — o link veio com `?usp=publish-editor` (link de edição); foi normalizado para `/viewform`.
 - Analytics (GA4/GTM/Meta Pixel) ainda não instalados — placeholders no `<head>` do `index.html`.
 - Bloco de estatísticas (horas de voo, anos, CIAC, frota) removido nesta fase — só botões. O código de contador em `app.js` está dormente, pronto se voltar.
 
